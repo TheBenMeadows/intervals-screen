@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/intervals-screen/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/intervals-screen)
+
 # Intervals: a 100 million hash screen
 
 This repository records a search of 100,000,000 hashes of Jeff Davis's generative work Intervals (https://heftgallery.com/intervals) and gives anyone the means to repeat it. The first version of this repository covered the first 10,000,000. This version extends the same sequence with the same script, and the digests of those first 100 chunks are unchanged.
